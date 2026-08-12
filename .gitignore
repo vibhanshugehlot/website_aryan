@@ -1,0 +1,8 @@
+node_modules/
+dist/
+references/
+references.zip
+*.log
+.env
+.env.*
+.repo-metadata/
